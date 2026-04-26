@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Điều phối</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+
+<h1>🚚 Hệ thống điều phối</h1>
+<button onclick="dieuPhoi()">🚀 Điều phối</button>
+
+<div style="display:flex">
+
+  <!-- MENU -->
+  <div style="width:200px;background:#5c6b8a;color:white;padding:10px">
+    <button onclick="showPage('orders')">Xem danh sách</button><br><br>
+    <button onclick="showPage('assign')">Phân công</button><br><br>
+    <button onclick="showPage('routes')">Tuyến đường</button><br><br>
+    <button onclick="showPage('tracking')">Theo dõi</button>
+  </div>
+
+  <!-- NỘI DUNG -->
+  <div style="flex:1;padding:20px">
+
+    <div id="orders">
+      <h2>Danh sách đơn</h2>
+      <table id="ordersTable"></table>
+    </div>
+
+    <div id="assign" style="display:none">
+      <h2>Phân công</h2>
+      <table id="assignTable"></table>
+    </div>
+
+    <div id="routes" style="display:none">
+      <h2>Tuyến đường</h2>
+      <div id="routesView"></div>
+    </div>
+
+    <div id="tracking" style="display:none">
+      <h2>Theo dõi</h2>
+      <div id="trackingView"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</body>
+</html>
